@@ -1,5 +1,7 @@
 class Solution {
 public:
+    //Time Complexity = O(n)
+    //Space Complexity = O(n)
     vector<int> getNSL(vector<int>& nums, int n) {
 
         stack<int> st;
